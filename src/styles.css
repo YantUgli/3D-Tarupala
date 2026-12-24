@@ -135,3 +135,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .list summary:hover { background: var(--muted); }
 .list summary:focus-visible { outline: 2px solid var(--primary-raised); outline-offset: 2px; }
 .list summary .count { margin-left: auto; font-weight: 500; }
+
+.credit { margin: 16px 0 0; padding-top: 10px; border-top: 1px solid var(--border); font-size: .75rem; line-height: 1.5; color: var(--muted-foreground); }
+.credit a { color: var(--primary-raised); }

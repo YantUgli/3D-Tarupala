@@ -30,3 +30,5 @@ Impor repo ini di Vercel (Add New Project). Framework Vite akan terdeteksi, dan 
 ## Lisensi pihak ketiga
 
 Font Plus Jakarta Sans memakai SIL Open Font License 1.1 (`public/fonts/OFL.txt`).
+
+Model `public/models/demo-board-layout.glb` berlisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). NodeMCU ESP-32S dan AJ-SR04M di dalamnya memakai komponen dari [pustaka 3D KiCad](https://gitlab.com/kicad/libraries/kicad-packages3D) karya KiCad Libraries contributors, yang diubah dan dirakit ulang. Kalau model ini dibagikan ulang, sertakan atribusi tersebut dan pakai lisensi yang sama.

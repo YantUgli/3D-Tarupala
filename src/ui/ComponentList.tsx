@@ -89,6 +89,13 @@ export function ComponentList({ selectedId, onSelect }: Props) {
         })}
         {groups.length === 0 && <p className="empty">Tidak ada komponen yang cocok.</p>}
       </nav>
+      <p className="credit">
+        Model papan berlisensi{" "}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.
+        NodeMCU ESP-32S dan AJ-SR04M memakai komponen dari{" "}
+        <a href="https://gitlab.com/kicad/libraries/kicad-packages3D" target="_blank" rel="noreferrer">pustaka 3D KiCad</a>{" "}
+        (KiCad Libraries contributors), diubah dan dirakit ulang.
+      </p>
     </div>
   );
 }
